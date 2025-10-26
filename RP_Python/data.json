@@ -1,0 +1,20 @@
+[
+  {
+    "date": "10-20-25",
+    "amount": 50.55,
+    "category": "Food",
+    "description": "Thai Food"
+  },
+  {
+    "date": "10-24-25",
+    "amount": 25.0,
+    "category": "Breakfast",
+    "description": "Starbucks"
+  },
+  {
+    "date": "10-15-25",
+    "amount": 30.55,
+    "category": "Snacks",
+    "description": "Chips and soda"
+  }
+]
